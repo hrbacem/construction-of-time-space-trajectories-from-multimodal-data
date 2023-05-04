@@ -52,4 +52,4 @@ LOGIN -> In public version are censored login information to Server and DB.
 
 
 # CONTACT
-In need for additional information, pelease contact me on email: mateshrbacek@seznam.cz
+If you need more information, please contact me by email:  mateshrbacek@seznam.cz
